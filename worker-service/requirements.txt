@@ -1,0 +1,4 @@
+aiokafka
+sqlalchemy
+pymysql
+asyncio
